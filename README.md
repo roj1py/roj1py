@@ -1,17 +1,43 @@
-<h1 align="center">Hi 👋, I'm Mouhemmed AKA Roj</h1>
-<h3 align="center">A Student in CyberSecurity</h3>
+<img src="./roj.svg" width="100%" alt="Roj — Computer science and cybersecurity">
 
-- I’m currently learning **to become a Security Analyst.**
-
-- 💬 Ask me about **PentrationTesting**
-
-- 📫 How to reach me **RojAltEsc@proton.me**
-
-- ⚡ Fun fact **I love learning new stuff in ComputerSience**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+  <a href="https://roj1py.github.io/blog/"><strong>Explore my 3D desk</strong></a>
+  &nbsp; · &nbsp;
+  <a href="mailto:RojAltEsc@proton.me">RojAltEsc@proton.me</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+## Hi, I’m Mouhemmed. Call me Roj.
+
+I’m a computer science student working toward becoming a **security analyst**. I love digging into how Linux works. Sometimes that starts with a CTF challenge. Sometimes it’s just one line of Bash that doesn’t do what I expected.
+
+### <code>~/lab</code> &nbsp; What I’m learning
+
+- **C** — Following pointers to see where my data lives in memory.
+- **Linux** — Working through processes, pipes, and permissions on [pwn.college](https://pwn.college/).
+- **Security** — Practicing with CTFs and learning to read compiled programs through reverse engineering.
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,python,bash,linux&amp;theme=dark" alt="C, Python, Bash and Linux" height="46">
+</p>
+
+<details>
+<summary><strong>Shell puzzle</strong> &nbsp; Why does this print <code>unset</code> in a default Bash session?</summary>
+
+```bash
+unset flag
+printf 'ROJ{pipes}\n' | read -r flag
+echo "${flag:-unset}"
+```
+
+Bash normally runs the last command in a pipeline in a subshell. The assignment disappears when that subshell exits. Process substitution lets the current shell run `read` instead.
+
+```bash
+read -r flag < <(printf 'ROJ{pipes}\n')
+echo "$flag"  # ROJ{pipes}
+```
+
+</details>
+
+---
+
+Ask me about **penetration testing**, or [send me a puzzle](mailto:RojAltEsc@proton.me) that made you curious.
