@@ -8,13 +8,13 @@
 
 ## Hi, I’m Mouhemmed. Call me Roj.
 
-I’m a computer science student working toward becoming a **security analyst**. I love digging into how Linux works. Sometimes that starts with a CTF challenge. Sometimes it’s just one line of Bash that doesn’t do what I expected.
+I’m a computer science student working toward becoming a **security expert**. I love digging into how Linux works. Sometimes that starts with a CTF challenge. Sometimes it’s just one line of Bash that doesn’t do what I expected.
 
 ### <code>~/lab</code> &nbsp; What I’m learning
 
-- **C** — Following pointers to see where my data lives in memory.
-- **Linux** — Working through processes, pipes, and permissions on [pwn.college](https://pwn.college/).
-- **Security** — Practicing with CTFs and learning to read compiled programs through reverse engineering.
+- **Competitive Coding** — How to think through problems and solve them in the most efficiente way
+- **Operating Systems** — System calls and architectures , and how OSs works
+- **Cyber Security** — Practicing with CTFs and learning to read compiled programs through reverse engineering.
 
 <p>
   <img src="https://skillicons.dev/icons?i=c,python,bash,linux&amp;theme=dark" alt="C, Python, Bash and Linux" height="46">
